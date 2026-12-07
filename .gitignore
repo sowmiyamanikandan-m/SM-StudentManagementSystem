@@ -1,0 +1,28 @@
+
+# Maven
+target/
+*.class
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbdist/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Database credentials - keep private
+src/main/resources/application.properties
+.env
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Mac files
+.DS_Store
