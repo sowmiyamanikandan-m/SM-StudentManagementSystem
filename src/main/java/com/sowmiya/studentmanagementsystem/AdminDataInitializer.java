@@ -1,3 +1,4 @@
+
 package com.sowmiya.studentmanagementsystem;
 
 import com.sowmiya.studentmanagementsystem.entity.Admin;
